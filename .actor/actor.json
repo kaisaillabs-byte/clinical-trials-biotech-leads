@@ -1,0 +1,38 @@
+{
+  "actorSpecification": 1,
+  "name": "clinical-trials-biotech-leads",
+  "title": "ClinicalTrials.gov Biotech Sponsors & Contact Leads Scraper",
+  "description": "Extract recruiting clinical trials, biotech & pharma industry sponsors, trial phases, enrollment counts, and direct study coordinator emails and phone numbers from ClinicalTrials.gov v2.",
+  "version": "1.0",
+  "buildTag": "latest",
+  "dockerfile": "../Dockerfile",
+  "readme": "../README.md",
+  "input": "./input_schema.json",
+  "storages": {
+    "dataset": {
+      "actorSpecification": 1,
+      "title": "Clinical Trial & Biotech Sponsor Leads",
+      "views": {
+        "overview": {
+          "title": "Biotech Trial Leads Overview",
+          "transformation": {
+            "fields": [
+              "nct_id",
+              "brief_title",
+              "overall_status",
+              "phases",
+              "lead_sponsor_name",
+              "lead_sponsor_class",
+              "primary_contact_name",
+              "primary_contact_email",
+              "primary_contact_phone",
+              "enrollment_count",
+              "conditions",
+              "study_url"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

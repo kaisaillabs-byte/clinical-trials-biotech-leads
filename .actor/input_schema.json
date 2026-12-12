@@ -1,0 +1,42 @@
+{
+  "title": "ClinicalTrials.gov Biotech Sponsors & Contact Leads Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "searchQuery": {
+      "title": "Condition / Drug / Keyword",
+      "type": "string",
+      "description": "Therapeutic area, drug modality, or keyword (e.g., 'oncology', 'GLP-1', 'CAR-T', 'mRNA', 'Alzheimer'). Leave empty for latest trials across all areas.",
+      "editor": "textfield",
+      "default": "oncology"
+    },
+    "statuses": {
+      "title": "Recruitment Status Filter",
+      "type": "array",
+      "description": "Filter by ClinicalTrials.gov recruitment statuses.",
+      "editor": "stringList",
+      "default": ["RECRUITING", "NOT_YET_RECRUITING"]
+    },
+    "onlyIndustrySponsors": {
+      "title": "Only Commercial Biotech / Pharma Sponsors (INDUSTRY)",
+      "type": "boolean",
+      "description": "Filter exclusively for commercial biotech, pharma, and medical-device sponsors (leadSponsor.class == INDUSTRY) for high-intent B2B sales & CRO prospecting.",
+      "default": true
+    },
+    "requireDirectEmail": {
+      "title": "Only Records With Direct Contact Email",
+      "type": "boolean",
+      "description": "Return only trials that list at least one central or site contact email address.",
+      "default": true
+    },
+    "maxItems": {
+      "title": "Maximum Trial Lead Records",
+      "type": "integer",
+      "description": "Maximum number of clinical trial & biotech sponsor lead records to extract.",
+      "default": 50,
+      "minimum": 1,
+      "maximum": 2500
+    }
+  },
+  "required": []
+}
